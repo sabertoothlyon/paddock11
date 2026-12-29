@@ -6,3 +6,5 @@ A Jurassic World asset-containment terminal for the Indominus rex paddock, built
 - Asset biometrics readout
 
 Live: https://sabertoothlyon.github.io/paddock11/
+
+Themes: use the Theme picker (bottom-right) for Original, Pirate, Vice Sunset, Vessel Ops, Kualoa, or Plain — your choice is remembered.
